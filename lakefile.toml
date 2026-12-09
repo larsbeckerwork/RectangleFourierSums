@@ -1,0 +1,25 @@
+name = "rectangle_fourier_sum"
+version = "0.1.0"
+defaultTargets = ["RectangleFourierSum"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "RectangleFourierSum"
+
+# Unmodified upstream code (see Upstream/SOURCE-*.json for commits and file hashes).
+[[lean_lib]]
+name = "Carleson"
+srcDir = "Upstream"
+globs = ["Carleson.+"]
+
+[[lean_lib]]
+name = "CarlesonLT"
+srcDir = "Upstream"
+globs = ["CarlesonLT.+"]

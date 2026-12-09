@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/roos-j/lean-lt-carleson",
+  "revision": "8dc5aac6926c9a8692e8790d1ef6008ed4d6b2a0",
+  "files": {
+    "CarlesonLT/Auto/ParametricIntegralContDiff.lean": "ff72ded757442e7b360be8cdf75e2bf8e0b6eb9e0cdff751ae2a779f153c83bf",
+    "CarlesonLT/Auto/HardyLittlewoodMaximal.lean": "f52e66ddb7c3f8a1e811b6ed25ecffec51d5987b15a1d71d757a2d36a46fd09f",
+    "CarlesonLT/Defs.lean": "4f9a8c73597fc3bd75779ecc4e28739b74db4d938e375691d69bcf152cf8ffa5",
+    "CarlesonLT/Auto/ModelOperator.lean": "ec2f146deb52fedd32adea54ac70b3ba596ef13a5b4524878fe8f5809cebfcc4",
+    "CarlesonLT/Auto/AnisotropicCarleson.lean": "40bcde9e471aa455f293ab011e7cd91b7333f5f93019741d4e906e546864fa2c",
+    "LICENSE-carlesonLT": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+  }
+}

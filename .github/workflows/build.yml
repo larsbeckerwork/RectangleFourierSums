@@ -1,0 +1,27 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      # Installs the toolchain from `lean-toolchain`, downloads the Mathlib cache
+      # and runs `lake build`.
+      - uses: leanprover/lean-action@v1
+
+      - name: Check the statements and the axioms
+        run: lake env lean CheckAxioms.lean
+
+      - name: Check the statement imports
+        run: python3 scripts/check_statements_imports.py
+
+      - name: Verify the vendored source hashes
+        run: python3 scripts/check_upstream_hashes.py
